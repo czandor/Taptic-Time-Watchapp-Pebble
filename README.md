@@ -55,7 +55,7 @@ Examples:
 
 | Pebble Round 2 (`gabbro`) | Round 2 Battery (`80`) | Core 2 Duo (`flint`) | Pebble 2 HR (`diorite`) | Pebble Time (`basalt`) | Pebble Time Round (`chalk`) | Pebble Steel (`aplite`) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| ![Gabbro Main](store/gabbro-01-main.png) | ![Gabbro Bat](store/gabbro-04-zoom-battery.png) | ![Flint Main](store/flint-01-main.png) | ![Diorite Main](store/diorite-01-main.png) | ![Basalt Bat](store/basalt-04-zoom-battery.png) | ![Chalk Main](store/chalk-01-main.png) | ![Aplite Bat](store/aplite-04-zoom-battery.png) |
+| ![Gabbro Main](store/gabbro-01-main.png) | ![Gabbro Bat](store/gabbro-04-zoom-battery.png) | ![Flint Main](store/flint-01-main.png) | ![Diorite HR](store/diorite-04-zoom-hr.png) | ![Basalt Bat](store/basalt-04-zoom-battery.png) | ![Chalk Main](store/chalk-01-main.png) | ![Aplite Bat](store/aplite-04-zoom-battery.png) |
 
 ## Building
 
