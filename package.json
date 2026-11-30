@@ -1,0 +1,114 @@
+{
+  "name": "taptic-time",
+  "author": "Andor Czafik",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Taptic Time watchapp for Pebble: haptic/beep readout of time and on-demand heart rate with high-contrast wall-to-wall zoomed display for low vision and blind users.",
+  "pebble": {
+    "displayName": "Taptic Time",
+    "uuid": "4aea909f-7e8a-4132-b730-e01168aeb6a9",
+    "sdkVersion": "3",
+    "targetPlatforms": [
+      "emery",
+      "gabbro",
+      "flint",
+      "basalt",
+      "chalk",
+      "diorite",
+      "aplite"
+    ],
+    "capabilities": [
+      "health"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "resources": {
+      "media": [
+        {
+          "type": "png",
+          "name": "IMAGE_MENU_ICON",
+          "file": "images/menu_icon.png",
+          "menuIcon": true
+        },
+        {
+          "type": "font",
+          "name": "FONT_TIME_56",
+          "file": "fonts/DejaVuSans-Bold.ttf",
+          "characterRegex": "[0-9:]",
+          "targetPlatforms": ["emery", "gabbro"]
+        },
+        {
+          "type": "font",
+          "name": "FONT_HR_48",
+          "file": "fonts/DejaVuSans-Bold.ttf",
+          "characterRegex": "[0-9\\-]",
+          "targetPlatforms": ["emery", "gabbro"]
+        },
+        {
+          "type": "font",
+          "name": "FONT_TIME_42",
+          "file": "fonts/DejaVuSans-Bold.ttf",
+          "characterRegex": "[0-9:]",
+          "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"]
+        },
+        {
+          "type": "font",
+          "name": "FONT_BAT_34",
+          "file": "fonts/DejaVuSans-Bold.ttf",
+          "characterRegex": "[0-9\\-]",
+          "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"]
+        },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_0",     "file": "images/ze_0.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_1",     "file": "images/ze_1.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_2",     "file": "images/ze_2.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_3",     "file": "images/ze_3.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_4",     "file": "images/ze_4.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_5",     "file": "images/ze_5.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_6",     "file": "images/ze_6.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_7",     "file": "images/ze_7.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_8",     "file": "images/ze_8.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_9",     "file": "images/ze_9.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_COLON", "file": "images/ze_colon.png", "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_DASH",  "file": "images/ze_dash.png",  "targetPlatforms": ["emery", "gabbro"] },
+
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_0",    "file": "images/z3_0.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_1",    "file": "images/z3_1.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_2",    "file": "images/z3_2.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_3",    "file": "images/z3_3.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_4",    "file": "images/z3_4.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_5",    "file": "images/z3_5.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_6",    "file": "images/z3_6.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_7",    "file": "images/z3_7.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_8",    "file": "images/z3_8.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_9",    "file": "images/z3_9.png",     "targetPlatforms": ["emery", "gabbro"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_DASH", "file": "images/z3_dash.png",  "targetPlatforms": ["emery", "gabbro"] },
+
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_0",     "file": "images/za_0.png",     "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_1",     "file": "images/za_1.png",     "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_2",     "file": "images/za_2.png",     "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_3",     "file": "images/za_3.png",     "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_4",     "file": "images/za_4.png",     "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_5",     "file": "images/za_5.png",     "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_6",     "file": "images/za_6.png",     "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_7",     "file": "images/za_7.png",     "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_8",     "file": "images/za_8.png",     "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_9",     "file": "images/za_9.png",     "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_COLON", "file": "images/za_colon.png", "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM_DASH",  "file": "images/za_dash.png",  "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_0",    "file": "images/za3_0.png",    "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_1",    "file": "images/za3_1.png",    "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_2",    "file": "images/za3_2.png",    "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_3",    "file": "images/za3_3.png",    "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_4",    "file": "images/za3_4.png",    "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_5",    "file": "images/za3_5.png",    "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_6",    "file": "images/za3_6.png",    "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_7",    "file": "images/za3_7.png",    "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_8",    "file": "images/za3_8.png",    "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_9",    "file": "images/za3_9.png",    "targetPlatforms": ["aplite", "basalt", "chalk", "diorite", "flint"] },
+        { "type": "bitmap", "memoryFormat": "1Bit", "name": "ZOOM3_DASH", "file": "images/za3_dash.png", "targetPlatforms": ["diorite"] }
+      ]
+    }
+  }
+}
